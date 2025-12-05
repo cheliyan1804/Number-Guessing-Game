@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="NGGstyle.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Number Guessing Game</h1>
+        <p>Guess a number between <strong>1</strong> and <strong>100</strong></p>
+
+        <input type="number" id="guess" placeholder="Enter your guess">
+        <button onclick="checkGuess()">Guess</button>
+
+        <p id="message"></p>
+        <p>Attempts: <span id="attempts">0</span></p>
+
+        <button id="restart" onclick="restartGame()">Restart</button>
+    </div>
+
+    <script src="NGGscript.js"></script>
+</body>
+</html>
